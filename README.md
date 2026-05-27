@@ -2,6 +2,8 @@
 Your project's description...
 
 ## Environments
+- Site Kick: https://da.live/#/jaydubb12/eds2
+- Admin tool: https://labs.aem.live/tools/user-admin/index.html
 - Preview: https://main--eds2--jaydubb12.aem.page/
 - Live: https://main--eds2--jaydubb12.aem.live/
 
